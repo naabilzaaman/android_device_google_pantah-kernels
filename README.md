@@ -1,7 +1,5 @@
-# Kernel prebuilts for Google Pixel 7 (panther) and Pixel 7 Pro (cheetah)
+# Pixel 7 / 7 Pro (pantah) kernel 6.12.93
 
-Linux 6.1.162 (android14-11 GKI), prebuilt.
-
-- GKI kernel (boot.img / Image.lz4): Google's android14-6.1 GKI build (ab16736902)
-- Vendor modules, dtbs and module lists: built from LineageOS's gs-6.1 kernel source (lineage-24.0)
-- Taken from LineageOS
+- Kernel by Syd (sidharthify): prebuilt 6.12.93-android16-6-syd from yaap/device_google_pantah-kernel (seventeen)
+- google_bcl.ko rebuilt from sidharthify/android_kernel_google_gs201 (6.12-test, 0224ca015) with patches/bcl-no-gpu-clkdiv.patch
+- Fix: BCL no longer clock-divides the GPU on vdroop, avoiding Mali DATA_INVALID_FAULT freezes on worn batteries
